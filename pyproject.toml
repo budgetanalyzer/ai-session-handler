@@ -34,7 +34,7 @@ ai-session-handler-codex-high = "ai_session_handler.provider_wrappers.codex_high
 
 [tool.dependency-contract]
 # renovate: datasource=pypi depName=uv
-uv = "0.13.15"
+uv = "0.14.0"
 
 [tool.uv]
 no-build-isolation-package = ["ai-session-handler"]
